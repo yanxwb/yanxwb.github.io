@@ -50,6 +50,64 @@
 
 .page__content {
 
+  .degree-dates {
+    white-space: nowrap;
+  }
+
+  .publication-groups {
+    h3, h4 {
+      text-wrap: balance;
+    }
+
+    strong {
+      white-space: nowrap;
+    }
+
+    h3 {
+      margin-top: 1.5em;
+      padding-left: 0.55em;
+      border-left: 3px solid $link-color;
+      font-size: 1.1em;
+    }
+
+    h4 {
+      margin: 1.25em 0 0.2em;
+      font-size: 1em;
+      line-height: 1.4;
+    }
+
+    h3 + h4 {
+      margin-top: 0.75em;
+    }
+
+    h4 > a {
+      color: mix(#000, $link-color, 40%);
+      text-decoration: none;
+
+      &:hover, &:focus {
+        text-decoration: underline;
+      }
+
+      & + a {
+        font-size: 0.9em;
+        font-weight: normal;
+        white-space: nowrap;
+      }
+    }
+
+    h4 + p {
+      margin-bottom: 0.35em;
+      font-size: 0.9em;
+      text-wrap: pretty;
+    }
+
+    h4 + p + p {
+      color: mix(#000, $gray, 26%);
+      font-size: 0.95em;
+      text-wrap: pretty;
+    }
+  }
+
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid $border-color;

@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Yanbo Wang"
 title_separator          : "-"
 name                     : &name "Yanbo Wang"
-description              : &description "Computer Science Undergraduate @ Xi'an Jiaotong University"
+description              : &description "Yanbo Wang is a Ph.D. student at Peking University working on foundation models for structured data and graph learning."
 url                      :  https://yanxwb.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "yanxwb/yanxwb.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -83,7 +83,7 @@ author:
   name             : "Yanbo Wang"
   avatar           : "profile.jpg"
   bio              : "Ph.D. Student at Peking University"
-  location         : "Beijing China"
+  location         : "Beijing, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?hl=zh-CN&user=Rmo7EXQAAAAJ"

@@ -1,93 +1,130 @@
 ---
 permalink: /
 title: "About Yanbo Wang"
-excerpt: "About me"
+excerpt: "Yanbo Wang is a Ph.D. student at Peking University working on foundation models for structured data and graph learning."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
   - /cv/
   - /resume
 ---
 
-Hello, I'm Yanbo Wang (王彦博), a dedicated Ph.D. student in Computer Science and Technology at Peking University, fortunate to be guided by Prof. [Muhan Zhang](https://muhanzhang.github.io/).
+I'm Yanbo Wang (王彦博), a Ph.D. student at the Institute for Artificial Intelligence, Peking University, advised by [Prof. Muhan Zhang](https://muhanzhang.github.io/).
 
-My academic journey began when I joined Xi'an Jiaotong University through the Honors Youth Program, where I earned my Bachelor's degree in Computer Science. During my undergraduate years, I had the privilege of being part of the [Collegiate Programming Contest school team](https://board.xjtuicpc.com/) and [LUD](https://luoundergradxjtu.github.io/) at Xi'an Jiaotong University, which greatly enriched my experience.
+I work on **foundation models for structured data**, especially relational databases. I also study how graph neural networks behave in practice and how to automate feature discovery across related tables.
 
-My research passion centers around relational databases, especially the foundation models for relational databases, and I'm always enthusiastic about engaging in discussions and idea exchange with fellow enthusiasts in this field. If you share this interest or would like to connect for any reason, please don't hesitate to reach out. Let's collaborate and explore the world of computer science together!
+I studied computer science in the Honors Science Program at Xi'an Jiaotong University, where I was a member of the [ICPC team](https://board.xjtuicpc.com/) and [LuD Lab](https://luoundergradxjtu.github.io/).
 
 ## Education
 
-- **Honors Youth Program, Xi'an Jiaotong University:** 2017 - 2019
-- **B.S. in Computer Science, Xi'an Jiaotong University:** 2019 - 2023
-- **Ph.D. in Intelligence Science and Technology (Computer Science), Peking University:** 2023 - 2028 (expected)
+- **Ph.D. in Computer Science**, Peking University <span class="degree-dates">(2023–2028, expected)</span>
+- **B.Eng. in Computer Science**, Xi'an Jiaotong University <span class="degree-dates">(2019–2023)</span>
+- **Special Class for the Gifted Young (少年班)**, Xi'an Jiaotong University <span class="degree-dates">(2017–2019)</span>
 
 ## Publications
 
-### Relational In-Context Learning via Synthetic Pre-training with Structural Prior [ICML 2026]
+<div class="publication-groups" markdown="1">
 
-- **Authors:** **Yanbo Wang**, Jiaxuan You, Chuan Shi, Muhan Zhang
-- **Description:** This paper proposes a first-time synthetic-only pre-training method for relational database in-context learning foundation models, which leverages a universal relational generator with structural priors to generate synthetic RDBs.
-- **Link:** [Arxiv](https://arxiv.org/abs/2603.03805)
+### Foundation Models for Structured Data
 
-### Reconsidering the Performance of GAE in Link Prediction [CIKM 2025 Best Full Paper]
+#### [Relational In-Context Learning via Synthetic Pre-training with Structural Prior](https://arxiv.org/abs/2603.03805) [ICML 2026]
 
-- **Authors:** Weishuo Ma, **Yanbo Wang**, Xiyuan Wang, Muhan Zhang
-- **Description:** This paper reevaluates the performance of Graph Autoencoders for link prediction, showing that with proper hyperparameter tuning, orthogonal embeddings, and linear propagation, a simple GAE can match SOTA GNNs in accuracy while being more efficient.
-- **Link:** [Arxiv](https://arxiv.org/abs/2411.03845)
+**Yanbo Wang**, Jiaxuan You, Chuan Shi, Muhan Zhang
 
-### Efficient Neural Common Neighbor for Temporal Graph Link Prediction [LoG 2025 Oral]
+RDB-PFN learns to make predictions on new databases through in-context learning. We pretrain it entirely on synthetic databases generated from a prior over relational structures and table contents.
 
-- **Authors:** Xiaohui Zhang\*, **Yanbo Wang\***, Xiyuan Wang, Muhan Zhang
-- **Description:** This paper presents an efficient method for temporal graph link prediction, achieving state-of-the-art results on a large-scale temporal dataset (TGB).
-- **Link:** [Arxiv](https://arxiv.org/abs/2406.07926)
+#### [Griffin: Towards a Graph-Centric Relational Database Foundation Model](https://arxiv.org/abs/2505.05568) [ICML 2025] · [Workshop version](https://openreview.net/forum?id=HNKZJJ8xQV)
 
-### Griffin: Towards a Graph-Centric Relational Database Foundation Model [ICML 2025]
+**Yanbo Wang**, Xiyuan Wang, Quan Gan, Minjie Wang, Qibin Yang, David Wipf, Muhan Zhang
 
-- **Authors:** **Yanbo Wang**, Xiyuan Wang, Quan Gan, Minjie Wang, Qibin Yang, David Wipf, Muhan Zhang
-- **Description:** This paper introduces Griffin, a novel graph-based foundation model that successfully tackles complex relational databases, showing strong predictive performance and transfer learning through its unified data handling, specialized graph neural network, and effective multi-stage pretraining.
-- **Link:** [Arxiv](https://arxiv.org/abs/2505.05568)
+This paper introduces Griffin, a novel graph-based foundation model that successfully tackles complex relational databases, showing strong predictive performance and transfer learning through its unified data handling, specialized graph neural network, and effective multi-stage pretraining.
 
-### 4DBInfer: A 4D Benchmarking Toolbox for Graph-Centric Predictive Modeling on Relational DBs [NeurIPS 2024]
+#### [GILT: An LLM-Free, Tuning-Free Graph Foundational Model for In-Context Learning](https://arxiv.org/abs/2510.04567) [GFM Workshop at ICML 2026, Oral]
 
-- **Authors:** Minjie Wang\*, Quan Gan\*, David Wipf, Zhenkun Cai, Ning Li, Jianheng Tang, Yanlin Zhang, Zizhao Zhang, Zunyao Mao, Yakun Song, **Yanbo Wang**, Jiahang Li, Han Zhang, Guang Yang, Xiao Qin, Chuan Lei, Muhan Zhang, Weinan Zhang, Christos Faloutsos, Zheng Zhang
-- **Description:** This toolbox transforms any relational database tasks into graph-based tasks for predictive modeling.
-- **Link:** [Arxiv](https://arxiv.org/abs/2404.18209)
+Weishuo Ma, **Yanbo Wang**, Xiyuan Wang, Lei Zou, Muhan Zhang
 
-### An Empirical Study of Realized GNN Expressiveness [ICML 2024]
+GILT uses in-context examples to classify nodes, edges, and entire graphs without relying on an LLM or fine-tuning on each new graph.
 
-- **Authors:** **Yanbo Wang**, Muhan Zhang
-- **Description:** This study investigates the capabilities of realized graph neural networks (GNNs), providing insights beyond the general GNN function space.
-- **Link:** [Arxiv](https://arxiv.org/abs/2304.07702)
+### Graph Learning: Methods and Empirical Analysis
 
-### TwiBot-22: Towards Graph-Based Twitter Bot Detection [NeurIPS 2022]
+#### [Reconsidering the Performance of GAE in Link Prediction](https://arxiv.org/abs/2411.03845) [CIKM 2025 Best Full Paper]
 
-- **Authors:** Shangbin Feng\*, Zhaoxuan Tan\*, Herun Wan\*, Ningnan Wang\*, Zilong Chen\*, Binchi Zhang\*, Qinghua Zheng, Wenqian Zhang, Zhenyu Lei, Shujie Yang, Xinshun Feng, Qingyue Zhang, Hongrui Wang, Yuhan Liu, Yuyang Bai, Heng Wang, Zijian Cai, **Yanbo Wang**, Lijing Zheng, Zihan Ma, Jundong Li, Minnan Luo
-- **Description:** A comprehensive benchmark for detecting Twitter bots using graph-based approaches.
-- **Link:** [Twibot-22](https://twibot22.github.io/)
+Weishuo Ma, **Yanbo Wang**, Xiyuan Wang, Muhan Zhang
 
-## Experience
+This paper reevaluates the performance of Graph Autoencoders for link prediction, showing that with proper hyperparameter tuning, orthogonal embeddings, and linear propagation, a simple GAE can match SOTA GNNs in accuracy while being more efficient.
+
+#### [Efficient Neural Common Neighbor for Temporal Graph Link Prediction](https://arxiv.org/abs/2406.07926) [LoG 2025 Oral]
+
+Xiaohui Zhang\*, **Yanbo Wang\***, Xiyuan Wang, Muhan Zhang
+
+TNCN updates each node's neighbor history as interactions arrive and uses multi-hop common neighbors to predict links in temporal graphs.
+
+#### [An Empirical Study of Realized GNN Expressiveness](https://arxiv.org/abs/2304.07702) [ICML 2024]
+
+**Yanbo Wang**, Muhan Zhang
+
+This study investigates the capabilities of realized graph neural networks (GNNs), providing insights beyond the general GNN function space.
+
+### Relational Learning Systems
+
+#### [StepRel: Efficient Relational Feature Search beyond Full Interaction History](https://openreview.net/forum?id=oyWlFKtCpZ) [ICLR 2027]
+
+**Yanbo Wang**, Muhan Zhang
+
+StepRel selectively reuses validation feedback to guide iterative refinement of relational features without retaining the full interaction history.
+
+#### [4DBInfer: A 4D Benchmarking Toolbox for Graph-Centric Predictive Modeling on Relational DBs](https://arxiv.org/abs/2404.18209) [NeurIPS 2024]
+
+Minjie Wang\*, Quan Gan\*, David Wipf, Zhenkun Cai, Ning Li, Jianheng Tang, Yanlin Zhang, Zizhao Zhang, Zunyao Mao, Yakun Song, **Yanbo Wang**, Jiahang Li, Han Zhang, Guang Yang, Xiao Qin, Chuan Lei, Muhan Zhang, Weinan Zhang, Christos Faloutsos, Zheng Zhang
+
+4DBInfer provides a unified framework for benchmarking predictive models across relational datasets and tasks.
+
+#### [TwiBot-22: Towards Graph-Based Twitter Bot Detection](https://twibot22.github.io/) [NeurIPS 2022]
+
+Shangbin Feng\*, Zhaoxuan Tan\*, Herun Wan\*, Ningnan Wang\*, Zilong Chen\*, Binchi Zhang\*, Qinghua Zheng, Wenqian Zhang, Zhenyu Lei, Shujie Yang, Xinshun Feng, Qingyue Zhang, Hongrui Wang, Yuhan Liu, Yuyang Bai, Heng Wang, Zijian Cai, **Yanbo Wang**, Lijing Zheng, Zihan Ma, Jundong Li, Minnan Luo
+
+A comprehensive benchmark for detecting Twitter bots using graph-based approaches.
+
+### Other Publications
+
+#### [TabDLM: Free-Form Tabular Data Generation via Joint Numerical-Language Diffusion](https://arxiv.org/abs/2602.22586) [NeurIPS 2026]
+
+Donghong Cai, Jiarui Feng, **Yanbo Wang**, Da Zheng, Yixin Chen, Muhan Zhang
+
+#### [Position: How Can Graphs Help Large Language Models?](https://doi.org/10.1007/s11704-026-51651-6) [FCS 2026]
+
+Xiyuan Wang, Yi Hu, **Yanbo Wang**, Chuan Shi, Muhan Zhang
+
+#### [SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061) [arXiv 2026]
+
+Juntong Wang, Haoyue Zhao, Guanghui Pan, Xiyuan Wang, **Yanbo Wang**, Qiyan Deng, Muhan Zhang
+
+</div>
+
+## Research Experience
+{: #experience}
 
 ### MuLab @ Peking University (PKU)
 
-- Conducting research on Graph-Centric Relational Databases
+- Research on foundation models for structured data and relational learning.
 - **Supervisor:** Prof. [Muhan Zhang](https://muhanzhang.github.io/)
-- **Dates:** September 2022 - Present
+- **Dates:** September 2022 – Present
 
 ### Amazon AI Lab, Shanghai
 
-- Remote intern, focusing on Relational Databases
-- **Supervisor:** Prof. [Muhan Zhang](https://muhanzhang.github.io/), Applied Scientist [Minjie Wang](https://jermainewang.github.io)
-- **Dates:** November 2023 - June 2025
+- **Research Intern** (remote). Developed Griffin (ICML 2025) and contributed to 4DBInfer (NeurIPS 2024).
+- **Supervisors:** Prof. [Muhan Zhang](https://muhanzhang.github.io/) and Applied Scientist [Minjie Wang](https://jermainewang.github.io)
+- **Dates:** November 2023 – July 2025
 
-### Luo Lab Undergraduate Division ([LUD](https://luoundergradxjtu.github.io/)) @ Xi'an Jiaotong University (XJTU)
+### Luo Lab Undergraduate Division ([LuD Lab](https://luoundergradxjtu.github.io/)) @ Xi'an Jiaotong University (XJTU)
 
-- Participated in [Twibot-22](https://twibot22.github.io/"Twibot-22") project as a team member
+- **Undergraduate Research Intern**. Worked on graph learning for social networks and contributed to [TwiBot-22](https://twibot22.github.io/).
 - **Supervisor:** Prof. [Minnan Luo](https://gr.xjtu.edu.cn/en/web/minnluo/home)
-- **Dates:** February 2022 - December 2022
+- **Dates:** February 2022 – September 2022
 
 ### Summer Workshop, School of Computing @ National University of Singapore (NUS)
 
-- Attended lectures on Visual Computing and developed a traffic sign recognition pipeline
+- Attended lectures on Visual Computing and developed a traffic sign recognition pipeline.
 - **Supervisor:** Prof. Terence Sim
-- **Dates:** May 2021 - August 2021
+- **Dates:** May 2021 – August 2021
